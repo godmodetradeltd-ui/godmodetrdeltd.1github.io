@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Godmode Trade Ltd — Industrial Machinery</title>
+  <meta name="description" content="Godmode Trade Ltd — търговия с индустриални машини: цигарени линии, пакетиращи системи за хранително-вкусовата промишленост, машини за мокри кърпи и др." />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <meta name="theme-color" content="#0f1115">
+
+  <style>
+    :root{
+      --bg:#0f1115; --card:#151922; --text:#e8ecf1; --muted:#a7b0be; --acc:#5aa0ff; --acc2:#69f0ae;
+      --radius:14px; --pad:18px; --maxw:1200px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,"Noto Sans",sans-serif; background:var(--bg); color:var(--text); line-height:1.6}
+    a{color:var(--acc); text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky; top:0; z-index:10; background:rgba(15,17,21,.92); backdrop-filter: blur(8px); border-bottom:1px solid #223049}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:12px var(--pad)}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.2px}
+    .logo-square{width:34px; height:34px; border-radius:8px; background:linear-gradient(135deg,var(--acc),var(--acc2)); display:inline-block}
+    nav{display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+    .spacer{flex:1}
+    .lang-toggle button{background:#1a2030; color:var(--text); border:1px solid #2a3142; padding:8px 12px; border-radius:10px; cursor:pointer;}
+    .lang-toggle button.active{border-color:var(--acc); box-shadow:0 0 0 2px rgba(90,160,255,.2) inset}
+    .logo-right{height:44px; width:auto; border-radius:50%; border:1px solid #2a3142}
+    main{max-width:var(--maxw); margin:32px auto; padding:0 var(--pad) 64px}
+    section{background:var(--card); border:1px solid #223049; border-radius:var(--radius); padding:24px; margin-bottom:18px}
+    h1,h2{margin:0 0 10px}
+    h1{font-size:2rem}
+    h2{font-size:1.25rem; color:var(--muted)}
+    p{margin:0 0 10px}
+    ul{padding-left:18px; margin:8px 0 0}
+    .grid{display:grid; gap:18px}
+    @media (min-width: 950px){ .grid-2{grid-template-columns:1fr 1fr} .grid-3{grid-template-columns:repeat(3,1fr)} }
+    .hero{background:#0c1018 url('assets/images/gallery-1.jpg') center/cover no-repeat; border:1px solid #223049; border-radius:var(--radius);}
+    .hero-inner{background:linear-gradient(90deg, rgba(12,16,24,.85), rgba(12,16,24,.35)); padding:40px; border-radius:var(--radius)}
+    .btn{background:linear-gradient(135deg,var(--acc),var(--acc2)); padding:10px 14px; border-radius:12px; color:#081018; font-weight:700; display:inline-block}
+    .btn-alt{border:1px solid #2a3142; padding:10px 14px; border-radius:12px; display:inline-block; color:var(--text)}
+    .machine-grid{display:grid; gap:18px}
+    @media (min-width: 950px){ .machine-grid{grid-template-columns:1fr 1fr 1fr} }
+    .machine-card{border:1px solid #223049; border-radius:12px; overflow:hidden; background:#121722}
+    .machine-card img{width:100%; height:auto; display:block; border-bottom:1px solid #223049}
+    .machine-card .body{padding:14px}
+    .gallery{display:grid; gap:14px}
+    @media (min-width: 900px){ .gallery{grid-template-columns:1fr 1fr} }
+    .gallery img{width:100%; height:auto; border-radius:12px; border:1px solid #223049}
+    footer{border-top:1px solid #223049; margin-top:24px; padding-top:16px; color:var(--muted); text-align:center}
+    .pill{display:inline-block; padding:2px 10px; border:1px solid #2a3142; border-radius:999px; font-size:.85rem; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap" style="display:flex; align-items:center; gap:16px">
+      <div class="brand">
+        <span class="logo-square" aria-hidden="true"></span>
+        <span>Godmode Trade Ltd</span>
+      </div>
+      <nav class="spacer">
+        <a class="pill" href="#about">About / За нас</a>
+        <a class="pill" href="#machines">Machines / Машини</a>
+        <a class="pill" href="#gallery">Gallery / Галерия</a>
+        <a class="pill" href="#contact">Contact / Контакти</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language" style="display:flex; gap:10px; align-items:center">
+        <button data-lang="bg" class="active" aria-pressed="true">BG</button>
+        <button data-lang="en" aria-pressed="false">EN</button>
+        <img src="assets/logo-header.png" alt="Godmode Logo" class="logo-right">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- BG CONTENT -->
+    <article data-i18n="bg">
+      <section class="hero" id="about">
+        <div class="hero-inner">
+          <h1>За нас</h1>
+          <p><strong>Godmode Trade Ltd</strong> е специализирана компания в търговията с индустриални машини за различни отрасли. Ние предлагаме висококачествени решения, които отговарят на най-високите стандарти за надеждност и ефективност.</p>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+            <a href="#machines" class="btn">Разгледай машините</a>
+            <a href="#contact" class="btn-alt">Контакти</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="products">
+        <h2>Нашите продукти</h2>
+        <ul>
+          <li><strong>Машини за производство и пакетиране на цигари</strong> – модерни технологии за цялостния производствен процес.</li>
+          <li><strong>Пакетиращи машини за хранително-вкусовата промишленост</strong> – решения за сигурно и прецизно опаковане на хранителни продукти.</li>
+          <li><strong>Машини за производство на мокри кърпи</strong> – автоматизирани системи за бързо и качествено производство.</li>
+          <li><strong>Други индустриални машини</strong> – разнообразно оборудване според нуждите на клиентите.</li>
+        </ul>
+      </section>
+
+      <section id="mission">
+        <h2>Нашата мисия</h2>
+        <p>Стремим се да предоставяме на бизнеса модерни и ефективни машини, които оптимизират производствените процеси и гарантират устойчиво развитие.</p>
+      </section>
+
+      <section id="machines">
+        <h2>Машини</h2>
+        <div class="machine-grid">
+          <div class="machine-card">
+            <img src="assets/images/protos-80-er.jpg" alt="Protos 80 ER">
+            <div class="body">
+              <h3>Protos 80 ER — цигарена машина</h3>
+              <ul>
+                <li>Производителност: до ~8,000 циг/мин (за regular)*</li>
+                <li>Формати: Regular, Slim, Super Slim*</li>
+                <li>Дължина на филтър/пръчка: ~65–110 мм*</li>
+                <li>Интеграция с пакетираща линия</li>
+              </ul>
+              <p class="muted">*Ориентировъчни стойности според конфигурация.</p>
+            </div>
+          </div>
+          <div class="machine-card">
+            <img src="assets/images/rovema-vffs.jpg" alt="ROVEMA VFFS">
+            <div class="body">
+              <h3>ROVEMA VFFS — вертикално пълнене и запечатване</h3>
+              <ul>
+                <li>Оформяне, пълнене и запечатване на пакети</li>
+                <li>Подходяща за snacks, кафе, прахове (MAP опции)</li>
+                <li>Хигиеничен дизайн, висока надеждност</li>
+                <li>Интеграция с дозиращи системи</li>
+              </ul>
+            </div>
+          </div>
+          <div class="machine-card">
+            <img src="assets/images/rovema-sd75.jpg" alt="ROVEMA SD 75">
+            <div class="body">
+              <h3>ROVEMA SD 75 — дозатор (auger)</h3>
+              <ul>
+                <li>Прецизно дозиране за прахообразни продукти</li>
+                <li>Бърза смяна и почистване</li>
+                <li>Работи в линия с VFFS</li>
+                <li>Опции за различни винтове/дози</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>Галерия</h2>
+        <div class="gallery">
+          <img src="assets/images/gallery-1.jpg" alt="Цигарени линии">
+          <img src="assets/images/gallery-2.jpg" alt="Опаковъчни линии">
+          <img src="assets/images/gallery-3.jpg" alt="Мокри кърпи">
+          <img src="assets/images/gallery-4.jpg" alt="Сервиз и поддръжка">
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Контакти</h2>
+        <p><strong>Имейл:</strong> <a href="mailto:godmodetrade.ltd@gmail.com">godmodetrade.ltd@gmail.com</a></p>
+        <p><strong>Телефон / WhatsApp:</strong> <a href="tel:+359889701889">+359 889 701 889</a></p>
+        <footer>© <span id="year-bg"></span> Godmode Trade Ltd</footer>
+      </section>
+    </article>
+
+    <!-- EN CONTENT -->
+    <article data-i18n="en" hidden>
+      <section class="hero" id="about-en">
+        <div class="hero-inner">
+          <h1>About Us</h1>
+          <p><strong>Godmode Trade Ltd</strong> is a specialized company engaged in the trade of industrial machinery for various industries. We provide high-quality solutions that meet the highest standards of reliability and efficiency.</p>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+            <a href="#machines-en" class="btn">View Machines</a>
+            <a href="#contact-en" class="btn-alt">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="products-en">
+        <h2>Our Products</h2>
+        <ul>
+          <li><strong>Cigarette production and packaging machines</strong> – modern technologies covering the entire manufacturing process.</li>
+          <li><strong>Packaging machines for the food industry</strong> – reliable solutions for safe and precise food packaging.</li>
+          <li><strong>Wet wipes production machines</strong> – automated systems for fast and consistent production.</li>
+          <li><strong>Other industrial machinery</strong> – a wide range of equipment tailored to client needs.</li>
+        </ul>
+      </section>
+
+      <section id="mission-en">
+        <h2>Our Mission</h2>
+        <p>We strive to deliver modern and efficient machinery that optimizes production processes and ensures sustainable business growth.</p>
+      </section>
+
+      <section id="machines-en">
+        <h2>Machines</h2>
+        <div class="machine-grid">
+          <div class="machine-card">
+            <img src="assets/images/protos-80-er.jpg" alt="Protos 80 ER">
+            <div class="body">
+              <h3>Protos 80 ER — cigarette maker</h3>
+              <ul>
+                <li>Capacity up to ~8,000 cigs/min (regular)*</li>
+                <li>Formats: Regular, Slim, Super Slim*</li>
+                <li>Rod/filter length approx. ~65–110 mm*</li>
+                <li>Integration with packing line</li>
+              </ul>
+              <p class="muted">*Indicative values only; depend on configuration.</p>
+            </div>
+          </div>
+          <div class="machine-card">
+            <img src="assets/images/rovema-vffs.jpg" alt="ROVEMA VFFS">
+            <div class="body">
+              <h3>ROVEMA VFFS — vertical form, fill & seal</h3>
+              <ul>
+                <li>Forming, filling & sealing of bags</li>
+                <li>For snacks, coffee, powders; MAP options</li>
+                <li>Hygienic design, high uptime</li>
+                <li>Integration with dosing systems</li>
+              </ul>
+            </div>
+          </div>
+          <div class="machine-card">
+            <img src="assets/images/rovema-sd75.jpg" alt="ROVEMA SD 75">
+            <div class="body">
+              <h3>ROVEMA SD 75 — auger filler</h3>
+              <ul>
+                <li>Accurate dosing for powdery products</li>
+                <li>Tool-less changeover and cleaning</li>
+                <li>Works inline with VFFS</li>
+                <li>Options for augers/dose ranges</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery-en">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <img src="assets/images/gallery-1.jpg" alt="Cigarette lines">
+          <img src="assets/images/gallery-2.jpg" alt="Packaging lines">
+          <img src="assets/images/gallery-3.jpg" alt="Wet wipes">
+          <img src="assets/images/gallery-4.jpg" alt="Service & after-sales">
+        </div>
+      </section>
+
+      <section id="contact-en">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> <a href="mailto:godmodetrade.ltd@gmail.com">godmodetrade.ltd@gmail.com</a></p>
+        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+359889701889">+359 889 701 889</a></p>
+        <footer>© <span id="year-en"></span> Godmode Trade Ltd</footer>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    const y = new Date().getFullYear();
+    const bgY = document.getElementById('year-bg'); if (bgY) bgY.textContent = y;
+    const enY = document.getElementById('year-en'); if (enY) enY.textContent = y;
+
+    const buttons = document.querySelectorAll('.lang-toggle button');
+    const blocks = document.querySelectorAll('article[data-i18n]');
+    function setLang(lang){
+      blocks.forEach(b => { b.hidden = b.getAttribute('data-i18n') !== lang; });
+      buttons.forEach(btn => {
+        const active = btn.dataset.lang === lang;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        document.documentElement.lang = lang;
+        window.scrollTo({top:0, behavior:'smooth'});
+      });
+    }
+    buttons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+  </script>
+</body>
+</html>
